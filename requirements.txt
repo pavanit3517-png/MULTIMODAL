@@ -1,0 +1,4 @@
+gradio
+gemini genai
+gTTS
+pillow
